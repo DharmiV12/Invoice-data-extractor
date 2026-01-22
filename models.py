@@ -1,0 +1,43 @@
+from pydantic import BaseModel
+from datetime import date
+
+class PDFResponse(BaseModel):
+    IRN: str
+    ack_no: int
+    ack_date: date
+    invoice_no: str
+    invoice_date: date
+    taxable_value: float
+    cgst_INR: float
+    sgst_utgst_INR: float
+    igst_INR: float
+    total_invoice_value: float
+    dealer_code: str
+    HIIB_MISP_code: str
+    account_holder_name: str
+    bank_name: str
+    bank_account_number: int
+    bank_branch: str
+    bank_IFSC_code: str
+    bank_MICR_code: int
+    HIIB_GSTIN: str
+    HIIB_pincode: int
+    HIIB_state_code: int
+    dealer_GSTIN: str
+    dealer_pincode: int
+    dealer_state_code: int
+    MSME_code: str
+    SAC_number: int
+    dealer_PAN_number: str
+    consigner_details: str
+    consigner_address: str
+    consigner_pincode: int
+    buyer_details: str
+    buyer_address: str
+    buyer_pincode: int
+    consigner_pace_of_supply: str
+    buyer_place_of_supply: str
+    description_of_service: str
+    OEM_name: str
+    quantity: int
+    period_of_service: date
